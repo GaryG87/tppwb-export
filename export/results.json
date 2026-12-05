@@ -1,5 +1,5 @@
 {
-  "zeit": "2026-12-04T04:16:39.319439+00:00",
+  "zeit": "2026-12-05T11:56:32.624713+00:00",
   "version": 28,
   "status": "ok",
   "klassierung": [
@@ -1359,7 +1359,7 @@
     "_seiten": {
       "interclubs": {
         "http": 200,
-        "text": "Mes équipes Mes équipes suivies Mes résultats en interclubs Période courante Classement octobre 2026 Classement mai 2026 Classement octobre 2025 Classement mai 2025 Classement octobre 2024 Classement mai 2024 Classement octobre 2023 Classement mai 2023 Classement octobre 2022 Aucun résultat trouvé function onRankingPeriodsChanged_ic() { var ordinal = $(\"#ddlRankingPeriod_ic\").val(); $(\"#myinterclubs_collapse_myresults_content\").load(\"/MyAFT/MyInterclubs/MyResultsData?ordinal=\" + ordinal); } Statut Actif Mes listes de force Messieurs ordre: 60 Messieurs 4 joueurs ordre: 60 Messieurs 25 ordre: 58 Messieurs 35 ordre: 47 Doubles Messieurs 35 ordre: 47 Voir toutes les listes Equipes à suivre Aucun résultat trouvé Ajouter $(function () { $(\"#txtTeamToFollow\").autocomplete({ source: \"/MyAFT/MyInterclubs/SearchInterclubsTeams\", minLength: 2, maxShowItems: 20, select: function (event, ui) { $(\"#hdTeamToFollow\").val(ui.item.id); } }); }); function addTeamToFollow() { var idTeam = $(\"#hdTeamToFollow\").val(); if (!isNaN(idTeam) && idTeam > 0) { var url = \"/MyAFT/MyInterclubs/TeamToFollow_Insert\"; var data = { \"idTeam\": idTeam }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_teamstofollow_wrapper\").html(res); $(\"#txtTeamToFollow\").val(\"\"); $(\"#hdTeamToFollow\").val(\"\"); $.RemoveBigLoading(); }); } else { alert(\"Please select a team!\"); } } function deleteTeamToFollow(idTeam) { if (idTeam > 0) { var response = confirm(\"Do you want to delete this item?\"); if (response) { var url = \"/MyAFT/MyInterclubs/TeamToFollow_Delete\"; var data = { \"idTeam\": idTeam }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_teamstofollow_wrapper\").html(res); $(\"#txtTeamToFollow\").val(\"\"); $(\"#hdTeamToFollow\").val(\"\"); $.RemoveBigLoading(); }); } } } Catégories à suivre Aucun résultat trouvé Ajouter $(function () { $(\"#txtCategoryToFollow\").autocomplete({ source: \"/MyAFT/MyInterclubs/SearchInterclubsCategories\", minLength: 2, maxShowItems: 20, select: function (event, ui) { $(\"#hdCategoryToFollow\").val(ui.item.id); } }); }); function addCategoryToFollow() { var values = $(\"#hdCategoryToFollow\").val().split(\";\"); var idIcDiv = values[0]; var regionID = values[1]; if (idIcDiv > 0) { var url = \"/MyAFT/MyInterclubs/CategoryToFollow_Insert\"; var data = { \"idIcDiv\": idIcDiv, \"regionID\": regionID }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_categoriestofollow_wrapper\").html(res); $(\"#txtCategoryToFollow\").val(\"\"); $(\"#hdCategoryToFollow\").val(\"\"); $.RemoveBigLoading(); }); } else { alert(\"Please select a team!\"); } } function deleteCategoryToFollow(idIcDiv,regionID) { if (idIcDiv > 0) { var response = confirm(\"Do you want to delete this item?\"); if (response) { var url = \"/MyAFT/MyInterclubs/CategoryToFollow_Delete\"; var data = { \"idIcDiv\": idIcDiv, \"regionID\": regionID }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_categoriestofollow_wrapper\").html(res); $(\"#txtCategoryToFollow\").val(\"\"); $(\"#hdCategoryToFollow\").val(\"\"); $.RemoveBigLoading(); }); } } } $(document).ready(function () { activeHoverForContextMenu($(\"#enableAutoHoverEvent\").find(\".hamburger\")); });"
+        "text": "Mes équipes Mes équipes suivies Mes résultats en interclubs Période courante Classement octobre 2026 Classement mai 2026 Classement octobre 2025 Classement mai 2025 Classement octobre 2024 Classement mai 2024 Classement octobre 2023 Classement mai 2023 Classement octobre 2022 Aucun résultat trouvé function onRankingPeriodsChanged_ic() { var ordinal = $(\"#ddlRankingPeriod_ic\").val(); $(\"#myinterclubs_collapse_myresults_content\").load(\"/MyAFT/MyInterclubs/MyResultsData?ordinal=\" + ordinal); } Statut Actif Mes listes de force Messieurs ordre: 59 Messieurs 4 joueurs ordre: 59 Messieurs 25 ordre: 57 Messieurs 35 ordre: 46 Doubles Messieurs 35 ordre: 46 Voir toutes les listes Equipes à suivre Aucun résultat trouvé Ajouter $(function () { $(\"#txtTeamToFollow\").autocomplete({ source: \"/MyAFT/MyInterclubs/SearchInterclubsTeams\", minLength: 2, maxShowItems: 20, select: function (event, ui) { $(\"#hdTeamToFollow\").val(ui.item.id); } }); }); function addTeamToFollow() { var idTeam = $(\"#hdTeamToFollow\").val(); if (!isNaN(idTeam) && idTeam > 0) { var url = \"/MyAFT/MyInterclubs/TeamToFollow_Insert\"; var data = { \"idTeam\": idTeam }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_teamstofollow_wrapper\").html(res); $(\"#txtTeamToFollow\").val(\"\"); $(\"#hdTeamToFollow\").val(\"\"); $.RemoveBigLoading(); }); } else { alert(\"Please select a team!\"); } } function deleteTeamToFollow(idTeam) { if (idTeam > 0) { var response = confirm(\"Do you want to delete this item?\"); if (response) { var url = \"/MyAFT/MyInterclubs/TeamToFollow_Delete\"; var data = { \"idTeam\": idTeam }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_teamstofollow_wrapper\").html(res); $(\"#txtTeamToFollow\").val(\"\"); $(\"#hdTeamToFollow\").val(\"\"); $.RemoveBigLoading(); }); } } } Catégories à suivre Aucun résultat trouvé Ajouter $(function () { $(\"#txtCategoryToFollow\").autocomplete({ source: \"/MyAFT/MyInterclubs/SearchInterclubsCategories\", minLength: 2, maxShowItems: 20, select: function (event, ui) { $(\"#hdCategoryToFollow\").val(ui.item.id); } }); }); function addCategoryToFollow() { var values = $(\"#hdCategoryToFollow\").val().split(\";\"); var idIcDiv = values[0]; var regionID = values[1]; if (idIcDiv > 0) { var url = \"/MyAFT/MyInterclubs/CategoryToFollow_Insert\"; var data = { \"idIcDiv\": idIcDiv, \"regionID\": regionID }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_categoriestofollow_wrapper\").html(res); $(\"#txtCategoryToFollow\").val(\"\"); $(\"#hdCategoryToFollow\").val(\"\"); $.RemoveBigLoading(); }); } else { alert(\"Please select a team!\"); } } function deleteCategoryToFollow(idIcDiv,regionID) { if (idIcDiv > 0) { var response = confirm(\"Do you want to delete this item?\"); if (response) { var url = \"/MyAFT/MyInterclubs/CategoryToFollow_Delete\"; var data = { \"idIcDiv\": idIcDiv, \"regionID\": regionID }; $.BigLoading(); $.post(url, data, function (res) { $(\"#myinterclubs_categoriestofollow_wrapper\").html(res); $(\"#txtCategoryToFollow\").val(\"\"); $(\"#hdCategoryToFollow\").val(\"\"); $.RemoveBigLoading(); }); } } } $(document).ready(function () { activeHoverForContextMenu($(\"#enableAutoHoverEvent\").find(\".hamburger\")); });"
       },
       "meine_turniere": {
         "http": 200,
@@ -1426,7 +1426,7 @@
   "kalender": {
     "seite": {
       "http": 200,
-      "laenge": 302896
+      "laenge": 304673
     },
     "gefundene_urls": [
       "/MyAFT/Clubs/Search",
@@ -1679,7 +1679,7 @@
       },
       "GET /MyAFT/Competitions/TournamentNews []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -1724,6 +1724,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -1882,7 +1886,7 @@
       },
       "POST /MyAFT/Competitions/TournamentNews []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -1927,6 +1931,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -2085,7 +2093,7 @@
       },
       "GET /MyAFT/Competitions/TournamentNews ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -2130,6 +2138,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -2288,7 +2300,7 @@
       },
       "POST /MyAFT/Competitions/TournamentNews ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -2333,6 +2345,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -2491,7 +2507,7 @@
       },
       "GET /MyAFT/Competitions/TournamentNews ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -2536,6 +2552,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -2694,7 +2714,7 @@
       },
       "POST /MyAFT/Competitions/TournamentNews ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 159811,
+        "laenge": 161588,
         "turniere": [
           [
             "AYWAILLE",
@@ -2739,6 +2759,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -2897,7 +2921,7 @@
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229830,
+        "laenge": 229627,
         "turniere": [
           [
             "AMAY",
@@ -3144,7 +3168,7 @@
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229830,
+        "laenge": 229627,
         "turniere": [
           [
             "AMAY",
@@ -3391,7 +3415,7 @@
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229830,
+        "laenge": 229627,
         "turniere": [
           [
             "AMAY",
@@ -3638,7 +3662,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -3683,6 +3707,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -3841,7 +3869,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -3886,6 +3914,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -4044,7 +4076,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -4089,6 +4121,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -4247,7 +4283,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -4292,6 +4328,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -4450,7 +4490,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -4495,6 +4535,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -4653,7 +4697,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 302896,
+        "laenge": 304673,
         "turniere": [
           [
             "AYWAILLE",
@@ -4698,6 +4742,10 @@
           [
             "CONDROZ",
             "18/02/2027"
+          ],
+          [
+            "CONDROZ",
+            "31/01/2027"
           ],
           [
             "EUPEN",
@@ -4891,7 +4939,7 @@
       {
         "monat": "01/2027",
         "filter": "C30.6",
-        "treffer": 50,
+        "treffer": 52,
         "abgeschnitten": false
       },
       {
@@ -4914,10 +4962,10 @@
       },
       {
         "klubliste": 376,
-        "provinz_zugeordnet": 319
+        "provinz_zugeordnet": 321
       }
     ],
-    "anzahl": 373,
+    "anzahl": 375,
     "turniere": [
       {
         "id": "361684",
@@ -15219,7 +15267,7 @@
         "start": "18/12/2026",
         "anmeldung_bis": "15/12/2026",
         "status": "",
-        "beschreibung": "",
+        "beschreibung": "Tournoi complet",
         "kategorien": [
           "D2",
           "D3",
@@ -15321,7 +15369,7 @@
         "start": "19/12/2026",
         "anmeldung_bis": "15/12/2026",
         "status": "",
-        "beschreibung": "Tournoi complet",
+        "beschreibung": "",
         "kategorien": [
           "F112",
           "F113",
@@ -15597,7 +15645,7 @@
         "start": "24/12/2026",
         "anmeldung_bis": "22/12/2026",
         "status": "",
-        "beschreibung": "",
+        "beschreibung": "Tournoi complet",
         "kategorien": [
           "D2",
           "D251",
@@ -16879,6 +16927,44 @@
         "provinz": "?"
       },
       {
+        "id": "362845",
+        "ort": "HOUDINOISRTC",
+        "start": "07/01/2027",
+        "anmeldung_bis": "05/01/2027",
+        "status": "",
+        "beschreibung": "Criterium Adultes Doubles",
+        "kategorien": [
+          "DD1",
+          "DD2",
+          "DD3",
+          "DD4",
+          "DD5",
+          "DD6",
+          "DD7",
+          "DM1",
+          "DM2",
+          "DM3",
+          "DM4",
+          "DM5",
+          "DM6",
+          "DM7",
+          "DMX1",
+          "DMX2",
+          "DMX3",
+          "DMX4",
+          "DMX5",
+          "DMX6",
+          "DMX7"
+        ],
+        "anmeldeoeffnung": [],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "3022",
+        "klub_voll": "R.T.C. HOUDINOIS",
+        "provinz": "?"
+      },
+      {
         "id": "362532",
         "ort": "VISE",
         "start": "08/01/2027",
@@ -17484,6 +17570,134 @@
         "provinz": "Brabant/Bruessel"
       },
       {
+        "id": "362707",
+        "ort": "BASTOGNE",
+        "start": "21/01/2027",
+        "anmeldung_bis": "19/01/2027",
+        "status": "",
+        "beschreibung": "",
+        "kategorien": [
+          "DD2",
+          "DD3",
+          "DD5",
+          "DD6",
+          "DM2",
+          "DM3",
+          "DM5",
+          "DM6",
+          "DMX2",
+          "DMX3",
+          "DMX5",
+          "DMX6"
+        ],
+        "anmeldeoeffnung": [],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "6004",
+        "klub_voll": "R.T.C. BASTOGNE",
+        "provinz": "Luxemburg"
+      },
+      {
+        "id": "362849",
+        "ort": "PLAINCHAMP",
+        "start": "21/01/2027",
+        "anmeldung_bis": "19/01/2027",
+        "status": "",
+        "beschreibung": "Criterium Adultes Doubles/Seniors by Cornet",
+        "kategorien": [
+          "D251",
+          "D252",
+          "D253",
+          "D254",
+          "D401",
+          "D402",
+          "D403",
+          "D404",
+          "D551",
+          "D552",
+          "D553",
+          "DD1",
+          "DD2",
+          "DD3",
+          "DD4",
+          "DD5",
+          "DD6",
+          "DD7",
+          "DM1",
+          "DM2",
+          "DM3",
+          "DM4",
+          "DM5",
+          "DM6",
+          "DM7",
+          "DMX1",
+          "DMX2",
+          "DMX3",
+          "DMX4",
+          "DMX5",
+          "DMX6",
+          "DMX7",
+          "M351",
+          "M352",
+          "M353",
+          "M354",
+          "M355",
+          "M356",
+          "M501",
+          "M502",
+          "M503",
+          "M504",
+          "M505",
+          "M601",
+          "M602",
+          "M603",
+          "M604"
+        ],
+        "anmeldeoeffnung": [],
+        "hat_M6": false,
+        "hat_M356": true,
+        "fuer_c306": true,
+        "klubcode": "3103",
+        "klub_voll": "T.C. PLAINCHAMP",
+        "provinz": "?"
+      },
+      {
+        "id": "362850",
+        "ort": "LAUSPRELLEACADEMYASBL",
+        "start": "21/01/2027",
+        "anmeldung_bis": "19/01/2027",
+        "status": "",
+        "beschreibung": "Criterium Adultes Doubles/Doubles Dames TWB",
+        "kategorien": [
+          "DD1",
+          "DD2",
+          "DD3",
+          "DD4",
+          "DD5",
+          "DD6",
+          "DD7",
+          "DM1",
+          "DM2",
+          "DM3",
+          "DM4",
+          "DM5",
+          "DM6",
+          "DM7",
+          "DMX1",
+          "DMX2",
+          "DMX3",
+          "DMX4",
+          "DMX5",
+          "DMX6",
+          "DMX7"
+        ],
+        "anmeldeoeffnung": [],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true
+      },
+      {
         "id": "362535",
         "ort": "MARMOTTE",
         "start": "21/01/2027",
@@ -17618,134 +17832,6 @@
         "provinz": "Luettich"
       },
       {
-        "id": "362707",
-        "ort": "BASTOGNE",
-        "start": "21/01/2027",
-        "anmeldung_bis": "19/01/2027",
-        "status": "",
-        "beschreibung": "",
-        "kategorien": [
-          "DD2",
-          "DD3",
-          "DD5",
-          "DD6",
-          "DM2",
-          "DM3",
-          "DM5",
-          "DM6",
-          "DMX2",
-          "DMX3",
-          "DMX5",
-          "DMX6"
-        ],
-        "anmeldeoeffnung": [],
-        "hat_M6": false,
-        "hat_M356": false,
-        "fuer_c306": true,
-        "klubcode": "6004",
-        "klub_voll": "R.T.C. BASTOGNE",
-        "provinz": "Luxemburg"
-      },
-      {
-        "id": "362849",
-        "ort": "PLAINCHAMP",
-        "start": "21/01/2027",
-        "anmeldung_bis": "19/01/2027",
-        "status": "",
-        "beschreibung": "Criterium Adultes Doubles/Seniors by Cornet",
-        "kategorien": [
-          "D251",
-          "D252",
-          "D253",
-          "D254",
-          "D401",
-          "D402",
-          "D403",
-          "D404",
-          "D551",
-          "D552",
-          "D553",
-          "DD1",
-          "DD2",
-          "DD3",
-          "DD4",
-          "DD5",
-          "DD6",
-          "DD7",
-          "DM1",
-          "DM2",
-          "DM3",
-          "DM4",
-          "DM5",
-          "DM6",
-          "DM7",
-          "DMX1",
-          "DMX2",
-          "DMX3",
-          "DMX4",
-          "DMX5",
-          "DMX6",
-          "DMX7",
-          "M351",
-          "M352",
-          "M353",
-          "M354",
-          "M355",
-          "M356",
-          "M501",
-          "M502",
-          "M503",
-          "M504",
-          "M505",
-          "M601",
-          "M602",
-          "M603",
-          "M604"
-        ],
-        "anmeldeoeffnung": [],
-        "hat_M6": false,
-        "hat_M356": true,
-        "fuer_c306": true,
-        "klubcode": "3103",
-        "klub_voll": "T.C. PLAINCHAMP",
-        "provinz": "?"
-      },
-      {
-        "id": "362850",
-        "ort": "LAUSPRELLEACADEMYASBL",
-        "start": "21/01/2027",
-        "anmeldung_bis": "19/01/2027",
-        "status": "",
-        "beschreibung": "Criterium Adultes Doubles/Doubles Dames TWB",
-        "kategorien": [
-          "DD1",
-          "DD2",
-          "DD3",
-          "DD4",
-          "DD5",
-          "DD6",
-          "DD7",
-          "DM1",
-          "DM2",
-          "DM3",
-          "DM4",
-          "DM5",
-          "DM6",
-          "DM7",
-          "DMX1",
-          "DMX2",
-          "DMX3",
-          "DMX4",
-          "DMX5",
-          "DMX6",
-          "DMX7"
-        ],
-        "anmeldeoeffnung": [],
-        "hat_M6": false,
-        "hat_M356": false,
-        "fuer_c306": true
-      },
-      {
         "id": "362705",
         "ort": "BARVAUX",
         "start": "24/01/2027",
@@ -17766,6 +17852,32 @@
         "klubcode": "6053",
         "klub_voll": "BARVAUX T.C.",
         "provinz": "Luxemburg"
+      },
+      {
+        "id": "362684",
+        "ort": "CONDROZ",
+        "start": "31/01/2027",
+        "anmeldung_bis": "29/01/2027",
+        "status": "",
+        "beschreibung": "",
+        "kategorien": [
+          "U7"
+        ],
+        "anmeldeoeffnung": [
+          {
+            "kategorien": [
+              "U7"
+            ],
+            "datum": "04/01/2027",
+            "uhrzeit": "19:00"
+          }
+        ],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "4037",
+        "klub_voll": "T.C. CONDROZ",
+        "provinz": "Luettich"
       },
       {
         "id": "362536",
@@ -20597,12 +20709,12 @@
     "abrufe": {
       "/cuts-des-classements": {
         "http": 200,
-        "laenge": 55146,
+        "laenge": 55145,
         "text": "Tennis Wallonie-Bruxelles window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-PSK1K0G893'); (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5Z58FK7'); --> setTimeout(\"checkLogin()\", 3000); function checkLogin() { $.get(\"/MyAFT/Home/CheckLogin?t=12345\",null,function(html){ $(\"#loginInfo\").html(html); }); } function checkVisitNewRanking() { var ranking = localStorage.getItem('ranking2022'); if (ranking !== \"1\") { localStorage.setItem('ranking2022','1'); window.location.href = 'https://www.aftnet.be/classements/index.html'; } } function loadScript(a){var b=document.getElementsByTagName(\"head\")[0],c=document.createElement(\"script\");c.type=\"text/javascript\",c.src=\"https://tracker.metricool.com/resources/be.js\",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:\"10b6164b55cf90b434aefddf3e914abe\"})}); // // // // // (function(d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s); js.id = id; js.src = \"//connect.facebook.net/fr_FR/sdk.js#xfbml=1&version=v2.8&appId=188389001208256\"; fjs.parentNode.insertBefore(js, fjs); }(document, 'script', 'facebook-jssdk')); Responsive menu Tennis Wallonnie Bruxelles Contactez-nous Suggestion A propos Branding Structure générale Régions FRBT Padel Règlements Liens utiles Nos partenaires Search for: Programme Score Inscriptions tournois Mon Tennis ACCUEIL + Actualité News JOUEURS + Affiliés Transferts Recherche Affiliés Affiliation Joueurs Assurances Documents Tennis en chaise CLUBS + Clubs Labellisation Girls Tennis Days Mon Club Tennis Wallonie-Bruxelles Recherche de Clubs Documents Clubs tennis en chaise Fêtes du tennis en club Demande de bourse labellisation TENNIS QUIZZ - Le match Nouveau code des sociétés Réglementation Générale Protection Données COMPETITIONS + Tournois Tournois TWB Belgian Junior Circuit Challenge 12 mètres Calendrier des tournois Ladies, Gentlemen & Senior Masters Masters de double Ethias Junior Masters Lotto Belgian Circuit Les tournois internationaux seniors en belgique Belgian Wheelchair Tennis Tour Top 100 Championnats Championnats de Belgique jeunes Championnats de Belgique vétérans Championnats de Belgique de tennis en chaise Championnats d'Europe individuels Compétitions par équipes Coupe Davis Billie Jean King Cup Interclubs Ethias Winter Cups Summer Cups European Youth Olympics Festival Tennis Europe Nations Challenge Règlements des compétitions et des classements 2027 Règlements et contacts Cuts des classements Tutoriels TOP TENNIS + Le Centre de formation de MONS La compétition La compétition nationale Catégories en AFT La compétiti"
       },
       "/TOP-TENNIS/La-competition-internationale/Classements": {
         "http": 200,
-        "laenge": 48028,
+        "laenge": 48027,
         "text": "Tennis Wallonie-Bruxelles window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-PSK1K0G893'); (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5Z58FK7'); --> setTimeout(\"checkLogin()\", 3000); function checkLogin() { $.get(\"/MyAFT/Home/CheckLogin?t=12345\",null,function(html){ $(\"#loginInfo\").html(html); }); } function checkVisitNewRanking() { var ranking = localStorage.getItem('ranking2022'); if (ranking !== \"1\") { localStorage.setItem('ranking2022','1'); window.location.href = 'https://www.aftnet.be/classements/index.html'; } } function loadScript(a){var b=document.getElementsByTagName(\"head\")[0],c=document.createElement(\"script\");c.type=\"text/javascript\",c.src=\"https://tracker.metricool.com/resources/be.js\",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:\"10b6164b55cf90b434aefddf3e914abe\"})}); // // // // // (function(d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s); js.id = id; js.src = \"//connect.facebook.net/fr_FR/sdk.js#xfbml=1&version=v2.8&appId=188389001208256\"; fjs.parentNode.insertBefore(js, fjs); }(document, 'script', 'facebook-jssdk')); Responsive menu Tennis Wallonnie Bruxelles Contactez-nous Suggestion A propos Branding Structure générale Régions FRBT Padel Règlements Liens utiles Nos partenaires Search for: Programme Score Inscriptions tournois Mon Tennis ACCUEIL + Actualité News JOUEURS + Affiliés Transferts Recherche Affiliés Affiliation Joueurs Assurances Documents Tennis en chaise CLUBS + Clubs Labellisation Girls Tennis Days Mon Club Tennis Wallonie-Bruxelles Recherche de Clubs Documents Clubs tennis en chaise Fêtes du tennis en club Demande de bourse labellisation TENNIS QUIZZ - Le match Nouveau code des sociétés Réglementation Générale Protection Données COMPETITIONS + Tournois Tournois TWB Belgian Junior Circuit Challenge 12 mètres Calendrier des tournois Ladies, Gentlemen & Senior Masters Masters de double Ethias Junior Masters Lotto Belgian Circuit Les tournois internationaux seniors en belgique Belgian Wheelchair Tennis Tour Top 100 Championnats Championnats de Belgique jeunes Championnats de Belgique vétérans Championnats de Belgique de tennis en chaise Championnats d'Europe individuels Compétitions par équipes Coupe Davis Billie Jean King Cup Interclubs Ethias Winter Cups Summer Cups European Youth Olympics Festival Tennis Europe Nations Challenge Règlements des compétitions et des classements 2027 Règlements et contacts Cuts des classements Tutoriels TOP TENNIS + Le Centre de formation de MONS La compétition La compétition nationale Catégories en AFT La compétiti"
       },
       "/MyAFT/MyResults/PrevisionalRanking": {
@@ -20635,11 +20747,11 @@
         "/MyAFT/Competitions/TournamentDetailCategories?idTournoi=362529&amp;subscrStartDate=07%2F12%2F2026&amp;subscrEndDate=29%2F12%2F2026&amp;displaySubscriptions=False&amp;maxSubscriptions=130&amp;tournoiDescription=SAINT-VITH%2007%2F12%2F2026",
         "/MyAFT/Competitions/TournamentDetailDraw?idTournoi=362529",
         "/MyAFT/Competitions/TournamentDetailRegisters?idTournoi=362529",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518266380&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518266395&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518266410&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518266425&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518266440&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029251&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029266&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029281&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029296&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029311&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
         "/MyAFT/Players",
         "/MyAFT/Players/Detail",
         "/MyAFT/Players/GetPlayersAutocomplete",
@@ -20659,7 +20771,7 @@
         "/MyAFT/TournamentSubscription/ConfirmNextOption"
       ],
       "treffer": {
-        "/MyAFT/Players/Index ['idTournoi']": {
+        "/MyAFT/Players ['idTournoi']": {
           "anzahl": 3,
           "spieler": [
             {
@@ -20702,11 +20814,11 @@
         "/MyAFT/Competitions/TournamentDetailCategories?idTournoi=362682&amp;subscrStartDate=07%2F12%2F2026&amp;subscrEndDate=04%2F01%2F2027&amp;displaySubscriptions=False&amp;maxSubscriptions=8&amp;tournoiDescription=SAINT-VITH%2007%2F12%2F2026",
         "/MyAFT/Competitions/TournamentDetailDraw?idTournoi=362682",
         "/MyAFT/Competitions/TournamentDetailRegisters?idTournoi=362682",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518359564&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518359579&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518359594&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518359614&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=041220260518359629&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108961&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108976&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108991&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258109006&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258109021&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
         "/MyAFT/Players",
         "/MyAFT/Players/Detail",
         "/MyAFT/Players/GetPlayersAutocomplete",
@@ -20726,7 +20838,25 @@
         "/MyAFT/TournamentSubscription/ConfirmNextOption"
       ],
       "treffer": {
-        "/MyAFT/Players/Index ['idTournoi']": {
+        "/MyAFT/Players ['idTournoi']": {
+          "anzahl": 3,
+          "spieler": [
+            {
+              "name": "ITF Junior",
+              "klassierung": "Arlon"
+            },
+            {
+              "name": "TWB Niveau",
+              "klassierung": "Aspirant"
+            },
+            {
+              "name": "TODO Tam",
+              "klassierung": "AFTGDPR"
+            }
+          ],
+          "auszug": "window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-PSK1K0G893'); (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-5Z58FK7'); sessionStorage.clear(); var imagePath = \"/MyAFT/Content/Images/\"; var isDisableLoading = false; function activeHoverForContextMenu(selector) { if (selector !== null && selector !== undefined) { selector.mouseenter(function (e) { isDisableLoading = true; var $this = $(this); var loadurl = $(this).attr(\"data-url\"); if (typeof loadurl !== typeof undefined && loadurl !== false) { $.get(loadurl, function (html) { $(\"#context-menu\").html(html); $this.contextmenu('show', e); isDisableLoading = false; }); } }); } } window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-1332364-5'); --> Tenni"
+        },
+        "/MyAFT/Players/Search ['idTournoi']": {
           "anzahl": 3,
           "spieler": [
             {
