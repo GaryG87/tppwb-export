@@ -1,5 +1,5 @@
 {
-  "zeit": "2026-12-05T11:56:32.624713+00:00",
+  "zeit": "2026-12-06T11:53:16.511800+00:00",
   "version": 28,
   "status": "ok",
   "klassierung": [
@@ -1426,7 +1426,7 @@
   "kalender": {
     "seite": {
       "http": 200,
-      "laenge": 304673
+      "laenge": 304679
     },
     "gefundene_urls": [
       "/MyAFT/Clubs/Search",
@@ -1679,7 +1679,7 @@
       },
       "GET /MyAFT/Competitions/TournamentNews []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -1882,11 +1882,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "POST /MyAFT/Competitions/TournamentNews []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -2089,11 +2089,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "GET /MyAFT/Competitions/TournamentNews ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -2296,11 +2296,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "POST /MyAFT/Competitions/TournamentNews ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -2503,11 +2503,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "GET /MyAFT/Competitions/TournamentNews ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -2710,11 +2710,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "POST /MyAFT/Competitions/TournamentNews ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 161588,
+        "laenge": 161594,
         "turniere": [
           [
             "AYWAILLE",
@@ -2917,11 +2917,11 @@
             "25/02/2027"
           ]
         ],
-        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 M'inscrire SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 Tournoi complet AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
+        "auszug": "Actualités tournois En cours A venir Passés Tous Afficher les onglets Près de chez moi Brabant Hainaut Liège Namur-Luxembourg Mes tournois Sélectionnez un mois... Novembre 2026 Décembre 2026 Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Semaine... du 28/11 au 06/12 du 05/12 au 13/12 du 12/12 au 20/12 du 19/12 au 27/12 du 26/12 au 03/01 Catégorie... Trier par... Tri par club Tri par date BEAUFAYS 13/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES JS - U7 M'inscrire THEUX 16/12/2026 CIRCUIT CHALLENGE CLUBS 12 METRES J - U7 M'inscrire BEAUFAYS 17/12/2026 Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 JS - G151, F151, G111, G112, G113, G131, G132, G133, G152, G153, F111, F112, F113, F131, F132, F133, F152, F153, U91, U92, U93 Tournoi complet MAISONBOIS 17/12/2026 CRITERIUM ADULTES - BC SM I* - Ethias Junior Tour GRADE 1 / GRADE 2 / GRADE 3 - Doubles Dames TWB JAVSD - DM2, DM3, DM4, DD4, DMX3, DMX4, M502, M503, M1BC1*, M2, M3, D2, D3, M353, M354, D252, D253, G111, G112, G113, G132, G133, F111, F112, F113, F132, F133, U91, U92, U93 Tournoi complet MOSA 17/12/2026 CRITERIUM ADULTES AVSD - DM4, DM5, DM6, DMX4, DMX5, M503, M504, M505, M4, M5, M6 Tournoi complet SMASH 2000 17/12/2026 CRITERIUM ADULTES - M502, M503, M504, M505, M352, M353, M354, M355, M356, D252, D253, D254 M'inscrire AYWAILLE 24/12/2026 CRITERIUM ADULTES -Ethias Junior Tour GRADE 1 - Doubles Dames TWB JAVSD - G151, F151, DM2, DM6, DD2, DD3, DD7, DMX2, DMX5, M502, M503, M504, M501, M5, M6, M352, M353, M354, M355, M356, D251, D252, D253, D254, G111, G131, F111, F131, U91 Tournoi complet CHENEE 24/12/2026 CRITERIUM ADULTES AVSD - DM5, DM6, DMX7, M2, M3, M4, M5, M356 M'inscrire MAISONBOIS 24/12/2026 CRITERIUM ADULTES - Ethias Junior Tour GRADE 1 (-15) / GRADE 2 (-15) / GRADE 3 (-15) - Doubles Dames TWB JAVSD - G151, F151, DM5, DM6, DD5, DD6, DMX4, DMX5, M504, M505, M3, M4, M5, M6, D3, D4, D5, M355, M356, D252, G152, G153, F152, F153 M'inscrire MOSA 24/12/2026 CRITERIUM ADULTES AVSD - DD6, D2, D3, D4, D5, M354, M355, M356 M'inscrire SMASH 51 24/12/2026 CRITERIUM ADULTES - BC SM I* AS - M1BC1*, M2, M3, M4, M5, M6, D2, D3, D4, D5 Tournoi complet GRACE 31/12/2026 CRITERIUM ADULTES - Doubles Dames TWB AVSD - DM2, DM3, DM4, DM5, DM6, DD2, DD3, DD4, DD5, DD6, DMX2, DMX3, DMX4, DMX5, DMX6, DMX7 Ouverture des inscriptions le 07/12/2026 à partir de 20:00 - M503, M504, M353, M354, M355, D251, D252, D253 Ouverture des inscriptions le 07/12/2026 à part"
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229627,
+        "laenge": 229825,
         "turniere": [
           [
             "AMAY",
@@ -3168,7 +3168,7 @@
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229627,
+        "laenge": 229825,
         "turniere": [
           [
             "AMAY",
@@ -3415,7 +3415,7 @@
       },
       "POST /MyAFT/Competitions/TournamentSearchResultData ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 229627,
+        "laenge": 229825,
         "turniere": [
           [
             "AMAY",
@@ -3662,7 +3662,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -3869,7 +3869,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments []": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -4076,7 +4076,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -4283,7 +4283,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments ['regionId']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -4490,7 +4490,7 @@
       },
       "GET /MyAFT/Competitions/Tournaments ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -4697,7 +4697,7 @@
       },
       "POST /MyAFT/Competitions/Tournaments ['idRegion']": {
         "content_type": "text/html; charset=utf-8",
-        "laenge": 304673,
+        "laenge": 304679,
         "turniere": [
           [
             "AYWAILLE",
@@ -4945,7 +4945,7 @@
       {
         "monat": "02/2027",
         "filter": "C30.6",
-        "treffer": 24,
+        "treffer": 25,
         "abgeschnitten": false
       },
       {
@@ -4957,15 +4957,15 @@
       {
         "monat": "04/2027",
         "filter": "C30.6",
-        "treffer": 16,
+        "treffer": 17,
         "abgeschnitten": false
       },
       {
         "klubliste": 376,
-        "provinz_zugeordnet": 321
+        "provinz_zugeordnet": 323
       }
     ],
-    "anzahl": 375,
+    "anzahl": 377,
     "turniere": [
       {
         "id": "361684",
@@ -14816,7 +14816,7 @@
         "start": "17/12/2026",
         "anmeldung_bis": "15/12/2026",
         "status": "",
-        "beschreibung": "CRITERIUM ADULTES",
+        "beschreibung": "Tournoi complet",
         "kategorien": [
           "DM4",
           "DM5",
@@ -14844,7 +14844,7 @@
         "start": "17/12/2026",
         "anmeldung_bis": "15/12/2026",
         "status": "",
-        "beschreibung": "Tournoi complet",
+        "beschreibung": "CRITERIUM ADULTES",
         "kategorien": [
           "D252",
           "D253",
@@ -15167,7 +15167,7 @@
         "start": "17/12/2026",
         "anmeldung_bis": "15/12/2026",
         "status": "",
-        "beschreibung": "Tournoi complet",
+        "beschreibung": "Criterium Adultes simples/Vétérans by Cornet",
         "kategorien": [
           "D2",
           "D251",
@@ -18235,6 +18235,66 @@
         "provinz": "?"
       },
       {
+        "id": "363190",
+        "ort": "ODRIMONT",
+        "start": "12/02/2027",
+        "anmeldung_bis": "09/02/2027",
+        "status": "",
+        "beschreibung": "",
+        "kategorien": [
+          "D252",
+          "M2",
+          "M3",
+          "M352",
+          "M353",
+          "M354",
+          "M355",
+          "M4",
+          "M5"
+        ],
+        "anmeldeoeffnung": [
+          {
+            "kategorien": [
+              "M352",
+              "M353",
+              "M354",
+              "M355",
+              "D252"
+            ],
+            "datum": "18/01/2027",
+            "uhrzeit": "21:00"
+          },
+          {
+            "kategorien": [
+              "M5"
+            ],
+            "datum": "19/01/2027",
+            "uhrzeit": "19:00"
+          },
+          {
+            "kategorien": [
+              "M3",
+              "M4"
+            ],
+            "datum": "19/01/2027",
+            "uhrzeit": "20:00"
+          },
+          {
+            "kategorien": [
+              "M2"
+            ],
+            "datum": "19/01/2027",
+            "uhrzeit": "21:00"
+          }
+        ],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "1066",
+        "klub_voll": "T.C. ODRIMONT",
+        "provinz": "Brabant/Bruessel"
+      },
+      {
         "id": "362540",
         "ort": "RACKET CLUB HUY",
         "start": "18/02/2027",
@@ -18805,6 +18865,105 @@
         "provinz": "Luettich"
       },
       {
+        "id": "362988",
+        "ort": "ATH",
+        "start": "25/02/2027",
+        "anmeldung_bis": "23/02/2027",
+        "status": "",
+        "beschreibung": "Criterium Adultes Simples/ Belgian Circuit M1 1 étoile/D1 1 étoile",
+        "kategorien": [
+          "D1BC1*",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "M1BC1*",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6"
+        ],
+        "anmeldeoeffnung": [
+          {
+            "kategorien": [
+              "D1BC1*",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            "datum": "01/02/2027",
+            "uhrzeit": "20:00"
+          },
+          {
+            "kategorien": [
+              "M5",
+              "M6"
+            ],
+            "datum": "02/02/2027",
+            "uhrzeit": "19:00"
+          },
+          {
+            "kategorien": [
+              "M3",
+              "M4"
+            ],
+            "datum": "02/02/2027",
+            "uhrzeit": "20:00"
+          },
+          {
+            "kategorien": [
+              "M1BC1*",
+              "M2"
+            ],
+            "datum": "02/02/2027",
+            "uhrzeit": "21:00"
+          }
+        ],
+        "hat_M6": true,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "3005",
+        "klub_voll": "R.T.C. ATH",
+        "provinz": "?"
+      },
+      {
+        "id": "362991",
+        "ort": "MOUSCRONTC",
+        "start": "25/02/2027",
+        "anmeldung_bis": "23/02/2027",
+        "status": "",
+        "beschreibung": "Criterium Adultes Doubles/ Doubles Dames TWB",
+        "kategorien": [
+          "DD1",
+          "DD2",
+          "DD3",
+          "DD4",
+          "DD5",
+          "DD6",
+          "DD7",
+          "DM1",
+          "DM2",
+          "DM3",
+          "DM4",
+          "DM5",
+          "DM6",
+          "DM7",
+          "DMX1",
+          "DMX2",
+          "DMX3",
+          "DMX4",
+          "DMX5",
+          "DMX6",
+          "DMX7"
+        ],
+        "anmeldeoeffnung": [],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true
+      },
+      {
         "id": "362546",
         "ort": "FLEMALLE",
         "start": "25/02/2027",
@@ -18978,105 +19137,6 @@
         "klubcode": "6063",
         "klub_voll": "T.C. HAILLOT",
         "provinz": "Luxemburg"
-      },
-      {
-        "id": "362988",
-        "ort": "ATH",
-        "start": "25/02/2027",
-        "anmeldung_bis": "23/02/2027",
-        "status": "",
-        "beschreibung": "Criterium Adultes Simples/ Belgian Circuit M1 1 étoile/D1 1 étoile",
-        "kategorien": [
-          "D1BC1*",
-          "D2",
-          "D3",
-          "D4",
-          "D5",
-          "M1BC1*",
-          "M2",
-          "M3",
-          "M4",
-          "M5",
-          "M6"
-        ],
-        "anmeldeoeffnung": [
-          {
-            "kategorien": [
-              "D1BC1*",
-              "D2",
-              "D3",
-              "D4",
-              "D5"
-            ],
-            "datum": "01/02/2027",
-            "uhrzeit": "20:00"
-          },
-          {
-            "kategorien": [
-              "M5",
-              "M6"
-            ],
-            "datum": "02/02/2027",
-            "uhrzeit": "19:00"
-          },
-          {
-            "kategorien": [
-              "M3",
-              "M4"
-            ],
-            "datum": "02/02/2027",
-            "uhrzeit": "20:00"
-          },
-          {
-            "kategorien": [
-              "M1BC1*",
-              "M2"
-            ],
-            "datum": "02/02/2027",
-            "uhrzeit": "21:00"
-          }
-        ],
-        "hat_M6": true,
-        "hat_M356": false,
-        "fuer_c306": true,
-        "klubcode": "3005",
-        "klub_voll": "R.T.C. ATH",
-        "provinz": "?"
-      },
-      {
-        "id": "362991",
-        "ort": "MOUSCRONTC",
-        "start": "25/02/2027",
-        "anmeldung_bis": "23/02/2027",
-        "status": "",
-        "beschreibung": "Criterium Adultes Doubles/ Doubles Dames TWB",
-        "kategorien": [
-          "DD1",
-          "DD2",
-          "DD3",
-          "DD4",
-          "DD5",
-          "DD6",
-          "DD7",
-          "DM1",
-          "DM2",
-          "DM3",
-          "DM4",
-          "DM5",
-          "DM6",
-          "DM7",
-          "DMX1",
-          "DMX2",
-          "DMX3",
-          "DMX4",
-          "DMX5",
-          "DMX6",
-          "DMX7"
-        ],
-        "anmeldeoeffnung": [],
-        "hat_M6": false,
-        "hat_M356": false,
-        "fuer_c306": true
       },
       {
         "id": "362548",
@@ -20186,6 +20246,66 @@
         "provinz": "Brabant/Bruessel"
       },
       {
+        "id": "363191",
+        "ort": "ODRIMONT",
+        "start": "02/04/2027",
+        "anmeldung_bis": "30/03/2027",
+        "status": "",
+        "beschreibung": "",
+        "kategorien": [
+          "D252",
+          "M2",
+          "M3",
+          "M352",
+          "M353",
+          "M354",
+          "M355",
+          "M4",
+          "M5"
+        ],
+        "anmeldeoeffnung": [
+          {
+            "kategorien": [
+              "M352",
+              "M353",
+              "M354",
+              "M355",
+              "D252"
+            ],
+            "datum": "08/03/2027",
+            "uhrzeit": "21:00"
+          },
+          {
+            "kategorien": [
+              "M5"
+            ],
+            "datum": "09/03/2027",
+            "uhrzeit": "19:00"
+          },
+          {
+            "kategorien": [
+              "M3",
+              "M4"
+            ],
+            "datum": "09/03/2027",
+            "uhrzeit": "20:00"
+          },
+          {
+            "kategorien": [
+              "M2"
+            ],
+            "datum": "09/03/2027",
+            "uhrzeit": "21:00"
+          }
+        ],
+        "hat_M6": false,
+        "hat_M356": false,
+        "fuer_c306": true,
+        "klubcode": "1066",
+        "klub_voll": "T.C. ODRIMONT",
+        "provinz": "Brabant/Bruessel"
+      },
+      {
         "id": "362722",
         "ort": "ANDENNE",
         "start": "03/04/2027",
@@ -20747,11 +20867,11 @@
         "/MyAFT/Competitions/TournamentDetailCategories?idTournoi=362529&amp;subscrStartDate=07%2F12%2F2026&amp;subscrEndDate=29%2F12%2F2026&amp;displaySubscriptions=False&amp;maxSubscriptions=130&amp;tournoiDescription=SAINT-VITH%2007%2F12%2F2026",
         "/MyAFT/Competitions/TournamentDetailDraw?idTournoi=362529",
         "/MyAFT/Competitions/TournamentDetailRegisters?idTournoi=362529",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029251&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029266&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029281&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029296&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258029311&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255005736&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255005751&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255005766&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255005781&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255005796&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
         "/MyAFT/Players",
         "/MyAFT/Players/Detail",
         "/MyAFT/Players/GetPlayersAutocomplete",
@@ -20789,7 +20909,7 @@
           ],
           "auszug": "window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-PSK1K0G893'); (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-5Z58FK7'); sessionStorage.clear(); var imagePath = \"/MyAFT/Content/Images/\"; var isDisableLoading = false; function activeHoverForContextMenu(selector) { if (selector !== null && selector !== undefined) { selector.mouseenter(function (e) { isDisableLoading = true; var $this = $(this); var loadurl = $(this).attr(\"data-url\"); if (typeof loadurl !== typeof undefined && loadurl !== false) { $.get(loadurl, function (html) { $(\"#context-menu\").html(html); $this.contextmenu('show', e); isDisableLoading = false; }); } }); } } window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-1332364-5'); --> Tenni"
         },
-        "/MyAFT/Players/Search ['idTournoi']": {
+        "/MyAFT/Players/Index ['idTournoi']": {
           "anzahl": 3,
           "spieler": [
             {
@@ -20814,11 +20934,11 @@
         "/MyAFT/Competitions/TournamentDetailCategories?idTournoi=362682&amp;subscrStartDate=07%2F12%2F2026&amp;subscrEndDate=04%2F01%2F2027&amp;displaySubscriptions=False&amp;maxSubscriptions=8&amp;tournoiDescription=SAINT-VITH%2007%2F12%2F2026",
         "/MyAFT/Competitions/TournamentDetailDraw?idTournoi=362682",
         "/MyAFT/Competitions/TournamentDetailRegisters?idTournoi=362682",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108961&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108976&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258108991&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258109006&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
-        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=051220261258109021&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255085266&amp;IdTournoi=361671&amp;PathRules=361671_4067.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255085286&amp;IdTournoi=361706&amp;PathRules=361706_4091.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255085301&amp;IdTournoi=361794&amp;PathRules=361794_4077.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255085316&amp;IdTournoi=361804&amp;PathRules=361804_4081.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
+        "/MyAFT/ContextMenu/TournamentsContextMenu?RandomString=061220261255085331&amp;IdTournoi=361818&amp;PathRules=361818_4001.pdf&amp;IsFollowedTournament=1&amp;FuncRefresh=refreshMyTournamentsData%28%29&amp;HasDraw=True&amp;IsPublishedDraws=True&amp;IsNamurLuxembourg=False",
         "/MyAFT/Players",
         "/MyAFT/Players/Detail",
         "/MyAFT/Players/GetPlayersAutocomplete",
@@ -20856,7 +20976,7 @@
           ],
           "auszug": "window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-PSK1K0G893'); (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-5Z58FK7'); sessionStorage.clear(); var imagePath = \"/MyAFT/Content/Images/\"; var isDisableLoading = false; function activeHoverForContextMenu(selector) { if (selector !== null && selector !== undefined) { selector.mouseenter(function (e) { isDisableLoading = true; var $this = $(this); var loadurl = $(this).attr(\"data-url\"); if (typeof loadurl !== typeof undefined && loadurl !== false) { $.get(loadurl, function (html) { $(\"#context-menu\").html(html); $this.contextmenu('show', e); isDisableLoading = false; }); } }); } } window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-1332364-5'); --> Tenni"
         },
-        "/MyAFT/Players/Search ['idTournoi']": {
+        "/MyAFT/Players/Index ['idTournoi']": {
           "anzahl": 3,
           "spieler": [
             {
